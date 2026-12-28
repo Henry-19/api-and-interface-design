@@ -1,9 +1,6 @@
 ---
 name: api-and-interface-design
-description: >-
-  Designs durable APIs and module interfaces using Hyrum's Law, the One-Version Rule,
-  explicit error semantics, and boundary validation. Use when designing public REST/RPC
-  APIs, SDK interfaces, or shared module boundaries.
+description: Designs durable APIs using Hyrum's Law, One-Version Rule, explicit errors, and boundary validation. Use when designing REST/RPC APIs, SDKs, or module boundaries.
 license: MIT
 compatibility: REST, GraphQL, gRPC, TypeScript, Python, Rust, Go interfaces
 metadata:
